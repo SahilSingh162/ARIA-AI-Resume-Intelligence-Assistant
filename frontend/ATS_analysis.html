@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ANALYSIS</title>
+    <link rel="stylesheet" href="ARIA.css" />
+  </head>
+  <body>
+    <div class="ANALYSIS0" id="ANALYSIS0">
+      <img id="ANALYSIS0_img0" src=".\img\LOGO.png" />
+    </div>
+
+    <div class="ANALYSIS_AREA">
+      <div class="ANALYSIS_container" id="container6">
+        <div class="container6_1">
+          <p id="para7">UPLOAD YOUR RESUME OR PASTE THE CONTENT</p>
+          <input id="INPUT" type="file" accept=".pdf,.doc,.docx" />
+          <label for="INPUT" id="upload-btn">UPLOAD RESUME📄</label>
+          <textarea id="ResumeTXT" rows="3"></textarea>
+        </div>
+
+        <div class="container6_2">
+          <p id="para7_1">UPLOAD YOUR JOB DESCRIPTION OR PASTE THE CONTENT</p>
+          <input id="INPUT_description" type="file" accept=".pdf,.doc,.docx" />
+          <label for="INPUT_description" id="Discription_upload-btn"
+            >UPLOAD JOB DESCRIPTION📄</label
+          >
+          <textarea id="DescriptionTXT" rows="3"></textarea>
+        </div>
+      </div>
+      <div class="parent_btw">
+        <button id="Submit">REVIEW</button>
+      </div>
+      <p id="analysis_status" role="status"></p>
+    </div>
+
+    <div class="ANALYSIS_container1" id="ANALYSIS_container1">
+      <h1 id="ANALYSIS_heading2">Review</h1>
+
+      <div id="ANALYSIS_part1">
+        <h3>ATS Score</h3>
+        <p id="ANALYSIS_ATS_Score"></p>
+      </div>
+      <div id="ANALYSIS_part2">
+        <h3>Matched Skills</h3>
+        <p id="ANALYSIS_Matched_skill"></p>
+      </div>
+      <div id="ANALYSIS_part3">
+        <h3>Missing skills</h3>
+        <p id="ANALYSIS_Missing_skills"></p>
+      </div>
+      <div id="ANALYSIS_part4">
+        <h3>Improvement suggestions</h3>
+        <p id="ANALYSIS_improvement_suggestions"></p>
+      </div>
+    </div>
+    <script src="ARIA_inputs.js"></script>
+    <script src="ATS_analysis.js"></script>
+  </body>
+</html>

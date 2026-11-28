@@ -1,0 +1,57 @@
+services:
+  database:
+    image: postgres:18
+
+    environment:
+      POSTGRES_DB: aria
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+
+    ports:
+      - "127.0.0.1:5433:5432"
+
+    volumes:
+      - postgres_data:/var/lib/postgresql
+      - ./DATABASE/ARIA.sql:/docker-entrypoint-initdb.d/01-aria.sql:ro
+
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d aria"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build: ./BACKEND
+
+    ports:
+      - "127.0.0.1:8000:8000"
+
+    env_file:
+      - .env
+
+    environment:
+      ARIA_DATABASE_URL: postgresql+psycopg://postgres:${POSTGRES_PASSWORD}@database:5432/aria
+      UPLOAD_DIR: /app/uploads
+
+    volumes:
+      - resume_uploads:/app/uploads
+
+    depends_on:
+      database:
+        condition: service_healthy
+
+  frontend:
+    build: ./frontend
+
+    ports:
+      - "127.0.0.1:5500:80"
+
+    volumes:
+      - ./frontend:/usr/share/nginx/html:ro
+
+    depends_on:
+      - backend
+
+volumes:
+  postgres_data:
+  resume_uploads:

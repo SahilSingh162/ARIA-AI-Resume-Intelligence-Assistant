@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ANALYZE_RESUME</title>
+    <link rel="stylesheet" href="ARIA.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn-uicons.flaticon.com/2.6.0/uicons-solid-straight/css/uicons-solid-straight.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn-uicons.flaticon.com/2.6.0/uicons-bold-straight/css/uicons-bold-straight.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn-uicons.flaticon.com/2.6.0/uicons-solid-rounded/css/uicons-solid-rounded.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <a id="nav0" style="color: white" href="#container6"
+        ><button class="image-btn">
+          UPLOAD YOUR RESUME OR PASTE THE CONTENT<i
+            class="fi fi-ss-angle-circle-right"
+          ></i></button
+      ></a>
+    </div>
+
+    <div class="parent5">
+      <nav class="Nav_bar">
+        <b>
+          <img id="logo1" src="./img/LOGO.png" alt="ARIA logo" class="logo" />
+
+          <a id="nav1" style="color: white" href="#parent">HOME</a>
+          <a id="nav2" style="color: white" href="#parent3">Features</a>
+          <a id="nav3" style="color: white" href="aboutus.html">About us</a>
+          <span id="user_name" style="color: white"></span>
+          <a id="nav4" style="color: white" href="./login.html?v=2">
+            Sign in / Login
+          </a>
+          <button id="MODE">Light mode☀️</button>
+        </b>
+      </nav>
+    </div>
+
+    <p id="para">What ARIA offers:</p>
+
+    <div class="parent" id="parent">
+      <div class="container2">
+        <h3>Resume Processing</h3>
+        <ul id="para2">
+          <li><b>PDF upload:</b> Upload your resume file.</li>
+          <li><b>Text extraction:</b> Reads and pulls text from the PDF.</li>
+          <li>
+            <b>Skill extraction:</b> Picks out skills mentioned (e.g., "Python",
+            "React").
+          </li>
+          <li>
+            <b>Section detection:</b> Identifies Education, Experience, Skills,
+            etc.
+          </li>
+        </ul>
+      </div>
+
+      <div class="container3">
+        <h3>Job Matching</h3>
+
+        <ul id="para3">
+          <li>
+            <b>Keyword comparison:</b> Compares resume terms vs. job
+            description.
+          </li>
+          <li><b>Matched skills:</b> Skills already present in your resume.</li>
+          <li><b>Missing skills:</b> Required skills your resume lacks.</li>
+          <li>
+            <b>Job description parsing:</b>Breaks down a job posting like a
+            resume
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="parent2" id="parent2">
+      <div class="container4">
+        <h3>ATS Analysis</h3>
+        <ul id="para4">
+          <li>
+            <b>ATS-style score:</b> Simulates how an ATS would rate your resume.
+          </li>
+          <li>
+            <b>Keyword relevance:</b> Matches resume keywords to the job
+            posting.
+          </li>
+          <li>
+            <b>Skill relevance:</b> Checks if listed skills fit the target job.
+          </li>
+          <li>
+            <b>Structure & formatting checks:</b> Flags formatting that could
+            confuse an ATS.
+          </li>
+        </ul>
+      </div>
+
+      <div class="container5">
+        <h3>AI Assistance</h3>
+        <ul id="para5">
+          <li>
+            <b>Grammar improvements:</b> Fixes grammar and language issues.
+          </li>
+          <li>
+            <b>Resume recommendations:</b> Tailored tips to strengthen your
+            resume.
+          </li>
+          <li>
+            <b>Bullet-point enhancement:</b> Rewrites bullets to be more
+            impactful.
+          </li>
+          <li>
+            <b>Professional summary support:</b> Helps write a stronger summary
+            section.
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container6" id="container6">
+      <div class="container6_1">
+        <p id="para7">UPLOAD YOUR RESUME OR PASTE THE CONTENT</p>
+        <input id="INPUT" type="file" accept=".pdf,.docx" />
+        <label for="INPUT" id="upload-btn">UPLOAD RESUME📄</label>
+        <textarea id="ResumeTXT" rows="15"></textarea>
+      </div>
+
+      <div class="container6_2">
+        <p id="para7_1">UPLOAD YOUR JOB DESCRIPTION OR PASTE THE CONTENT</p>
+        <input id="INPUT_description" type="file" accept=".pdf,.docx" />
+        <label for="INPUT_description" id="Discription_upload-btn"
+          >UPLOAD JOB DESCRIPTION📄</label
+        >
+        <textarea id="DescriptionTXT" rows="15"></textarea>
+      </div>
+    </div>
+    <div class="parent_btw">
+      <button id="Submit">SUBMIT</button>
+    </div>
+
+    <p id="analysis_status" role="status"></p>
+
+
+    </section>
+
+    <p id="para6">
+      <span
+        >You upload your resume<i class="fa-solid fa-upload"></i> and it
+        generates interview questions based on it. You answer out loud like a
+        real interview, and it checks your answer, your speaking pace, and how
+        confident you sounded — then gives feedback and tracks your progress
+        over time. "It's a mock interview coach — you speak your answers<i
+          class="fa-solid fa-microphone"
+        ></i
+        >, AI grades them, and you get feedback to improve<i
+          class="fa-regular fa-comment"
+        ></i
+        >.</span
+      >
+    </p>
+
+    <div class="parent3" id="parent3">
+      <div class="container7">
+        <h2>Dual-Mode ATS Analysis</h2>
+        <p id="para8">
+          Upload your resume above for a detailed ATS review — or upload just
+          the job description to get the key skills you should add to land that
+          role.
+        </p>
+        <button id="ATS_score">
+          Calculate score<i class="fi fi-bs-list"></i>
+        </button>
+      </div>
+
+      <div class="container8">
+        <h2>Mock Interview Coach</h2>
+        <p id="para9">
+          According to your resume AI generates a mock interview to enhance your
+          ability to perform in interview
+        </p>
+        <button id="MockInterviewer">
+          Let's get started<i class="fi fi-bs-address-card"></i>
+        </button>
+      </div>
+
+      <div class="container9">
+        <h2>Resume templates/builder</h2>
+        <p id="para10">
+          You can build a resume from scratch using ATS-friendly templates
+        </p>
+        <button id="Templates_btn">
+          Create Templates<i class="fi fi-bs-add-document"></i>
+        </button>
+      </div>
+
+      <div class="container10">
+        <h2>Multi-Resume Comparison</h2>
+        <p id="para11">
+          Upload two versions of resume, see which one scores higher against the
+          same job description — know exactly which edits actually helped
+        </p>
+        <button id="resumeComparison">
+          Start comparing<i class="fi fi-sr-scale-comparison-alt"></i>
+        </button>
+      </div>
+    </div>
+
+    <div class="parent4" id="parent4">
+      <div class="container11">
+        <h2>Track Your Progress</h2>
+        <p id="para12">
+          Every resume, every mock interview, every score — all in one place, so
+          you can watch yourself improve. <br />
+          From your first upload to your best score yet — track every version,
+          every practice interview, and every milestone in one dashboard.
+        </p>
+        <button id="ProgressDashboard">
+          View Progress <i class="fi fi-bs-arrow-comparison"></i>
+        </button>
+      </div>
+    </div>
+
+    <script src="ARIA.js"></script>
+  </body>
+</html>

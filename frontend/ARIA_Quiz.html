@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QUIZ_time</title>
+    <link rel="stylesheet" href="ARIA.css" />
+  </head>
+  <body>
+    <div class="QUIZ_AREA0" id="QUIZ_AREA0">
+      <img id="QUIZ_img0" src=".\img\LOGO.png" />
+    </div>
+
+    <div class="QUIZ_AREA">
+      <div class="QUIZ_container" id="container6">
+        <div class="container6_1">
+          <p id="para7">UPLOAD YOUR RESUME OR PASTE THE CONTENT</p>
+          <input id="INPUT" type="file" accept=".pdf,.doc,.docx" />
+          <label for="INPUT" id="upload-btn">UPLOAD RESUME📄</label>
+          <textarea id="ResumeTXT" rows="3"></textarea>
+        </div>
+
+        <div class="container6_2">
+          <p id="para7_1">UPLOAD YOUR JOB DESCRIPTION OR PASTE THE CONTENT</p>
+          <input id="INPUT_description" type="file" accept=".pdf,.doc,.docx" />
+          <label for="INPUT_description" id="Discription_upload-btn"
+            >UPLOAD JOB DESCRIPTION📄</label
+          >
+          <textarea id="DescriptionTXT" rows="3"></textarea>
+        </div>
+      </div>
+      <div class="parent_btw">
+        <button id="Submit">GENERATE</button>
+      </div>
+      <p id="quiz_status" role="status"></p>
+    </div>
+
+    <div class="QUIZ_AREA00" id="QUIZ_AREA00">
+      <h2>ARIA Mock Interview</h2>
+      <h3>Question</h3>
+      <p id="mock_para1"></p>
+      <div id="quizarea000">
+        <textarea
+          id="mock_para2"
+          rows="8"
+          maxlength="5000"
+          placeholder="Type your interview answer here..."
+        ></textarea>
+      </div>
+
+      <div class="Mock_btns" id="Mock_btns">
+        <button id="mock_btn1">Previous</button>
+        <button id="mock_btn2">Next Question</button>
+      </div>
+    </div>
+
+    <div class="QUIZ_AREA1">
+      <h3>Final Score and Feedback</h3>
+      <p id="mock_para3"></p>
+    </div>
+    <script src="ARIA_inputs.js"></script>
+    <script src="QUIZ.js"></script>
+  </body>
+</html>

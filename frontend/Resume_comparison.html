@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RESUME_COMPARISON</title>
+    <link rel="stylesheet" href="ARIA.css" />
+  </head>
+  <body>
+    <div class="Comparison0" id="Comparison0">
+      <img id="Comparison0_img0" src=".\img\LOGO.png" />
+    </div>
+
+    <div class="Comparison_container" id="container6">
+      <div class="container6_1">
+        <input id="INPUT" type="file" accept=".pdf,.docx" />
+        <label for="INPUT" id="upload-btn">UPLOAD RESUME📄</label>
+        <textarea id="ResumeTXT" rows="3"></textarea>
+      </div>
+
+      <div class="container6_2">
+        <input id="INPUT_description" type="file" accept=".pdf,.docx" />
+        <label for="INPUT_description" id="Discription_upload-btn"
+          >UPLOAD SECOND RESUME📄</label
+        >
+        <textarea id="DescriptionTXT" rows="3"></textarea>
+      </div>
+    </div>
+    <div class="Comparison1" id="Comparison1">
+      <h2>Job Description</h2>
+      <textarea id="Comparison_jon_DescriptionTXT" rows="3"></textarea>
+    </div>
+    <button id="comparison_btn" type="button">COMPARE RESUMES</button>
+    <p id="comparison_status" role="status"></p>
+
+    <div class="Comparison2" id="Comparison2">
+      <div class="Comparison2_1" id="Comparison2_1">
+        <h2>Resume1</h2>
+        <h2>ATS Score</h2>
+        <div id="circular_progress">
+          <span id="score_value"></span>
+        </div>
+        <hr />
+        <h4>Matched skills</h4>
+        <p id="comparison_para1"></p>
+        <h4>Missing Skills</h4>
+        <p id="comparison_para2"></p>
+        <hr />
+        <h4>Improvement suggestions</h4>
+        <p id="comparison_para3"></p>
+      </div>
+
+      <div class="Comparison2_2" id="Comparison2_2">
+        <h2>Resume2</h2>
+        <h2>ATS Score</h2>
+        <div id="circular_progress_2">
+          <span id="score_value_2"></span>
+        </div>
+        <hr />
+        <h4>Matched skills</h4>
+        <p id="comparison_para4"></p>
+        <h4>Missing Skills</h4>
+        <p id="comparison_para5"></p>
+        <hr />
+        <h4>Improvement suggestions</h4>
+        <p id="comparison_para6"></p>
+      </div>
+    </div>
+
+    <div class="Comparison3">
+      <h3>Comparison Summary</h3>
+      <p id="comparison_para7"></p>
+    </div>
+    <script src="Resume_comparison.js"></script>
+  </body>
+</html>

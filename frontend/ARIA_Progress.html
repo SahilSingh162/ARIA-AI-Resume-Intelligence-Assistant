@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PROGRESS TRACKER</title>
+    <link rel="stylesheet" href="ARIA.css" />
+  </head>
+  <body>
+    <div class="Progress_container1" id="Progress_container1">
+      <h2>ARIA | Track Your Progress</h2>
+      <div class="Progress_container2" id="Progress_container2">
+        <div class="Progress_container2_1">
+          <h2>📃</h2>
+          <p id="Progress_para1"></p>
+          <h2>Latest ATS Score</h2>
+        </div>
+        <div class="Progress_container2_2">
+          <h2>🏆</h2>
+          <p id="Progress_para2"></p>
+          <h2>Best ATS Score</h2>
+        </div>
+      </div>
+
+      <div class="Progress_container3" id="Progress_container3">
+        <h3>ATS Score Progress</h3>
+
+        <canvas id="ATS_graph"></canvas>
+      </div>
+    </div>
+    <div class="Progress_container4" id="Progress_container4">
+      <div class="Progress_container4_1" id="Progress_container4_1">
+        <h2>Total Quiz</h2>
+        <p id="Progress_para3"></p>
+      </div>
+      <div class="Progress_container4_2" id="Progress_container4_2">
+        <h2>Average Score</h2>
+        <p id="Progress_para4"></p>
+      </div>
+    </div>
+
+    <div class="Progress_container5">
+      <table class="progress_table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>ATS Score</th>
+            <th>Keyword Score</th>
+            <th>Section Score</th>
+            <th>Format Score</th>
+          </tr>
+        </thead>
+
+        <tbody id="history_body"></tbody>
+      </table>
+
+      <p id="history_status"></p>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="ARIA_Progress.js"></script>
+  </body>
+</html>

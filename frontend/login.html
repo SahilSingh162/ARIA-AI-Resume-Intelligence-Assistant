@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ARIA | Login</title>
+    <link rel="stylesheet" href="signin.css" />
+  </head>
+  <body class="auth-page">
+    <main class="auth-card">
+      <img class="auth-logo" src="./img/LOGO.png" alt="ARIA" />
+      <p class="brand-text">AI Resume Intelligence Assistant</p>
+      <h1>Welcome back</h1>
+      <p class="subtitle">Log in to your account</p>
+      <form id="loginForm" method="post">
+        <label for="email">Email address</label>
+        <input
+          type="email"
+          id="email"
+          placeholder="Enter your email"
+          autocomplete="email"
+          required
+        />
+        <label for="password">Password</label>
+        <input
+          type="password"
+          id="password"
+          placeholder="Enter your password"
+          autocomplete="current-password"
+          required
+        />
+        <label class="show-password">
+          <input type="checkbox" id="showPassword" /> Show password
+        </label>
+        <button type="submit" class="auth-btn">Log in</button>
+        <p id="authStatus" class="auth-status" role="status"></p>
+      </form>
+      <p class="switch-page">
+        New to ARIA? <a href="signup.html">Create account</a>
+      </p>
+    </main>
+    <script src="ARIA_login.js"></script>
+  </body>
+</html>

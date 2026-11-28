@@ -1,0 +1,1704 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  border-radius: 18px;
+  box-shadow: 0 0 25px rgba(59, 130, 246, 0.5);
+  border: 2px solid rgba(96, 165, 250, 0.4);
+  background-color: black;
+  padding: 5px;
+}
+
+.container {
+  height: 680px;
+  background-image: url("./img/AA.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  opacity: 1;
+  z-index: 0;
+  margin-bottom: 20px;
+  border: 10px;
+  padding: 10px;
+  align-items: center;
+}
+
+.image-btn {
+  position: absolute;
+  bottom: 50px; /* adjust placement to match where you want it on the image */
+  right: 80%;
+  transform: translateX(20%);
+  z-index: 2; /* keep above any ::before overlay if you add one later */
+  padding: 14px;
+  background: rgba(
+    2,
+    15,
+    49,
+    0.6
+  ); /* semi-transparent so it blends with the image */
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-color: #4ca5ff;
+  border-radius: 12px;
+  font-size: 15px;
+  cursor: pointer;
+  backdrop-filter: blur(2px); /* optional — subtle frosted-glass look */
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  max-width: 400px;
+}
+.image-btn i {
+  color: #60a5fa;
+  font-size: 25px;
+  margin-left: 1px;
+  padding: 2px;
+}
+
+.image-btn:hover {
+  background: rgba(0, 0, 0, 0.8);
+}
+
+.parent,
+.parent2 {
+  font-family: sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  display: flex;
+  align-items: center;
+  background-color: rgba(11, 1, 53, 0.61);
+  margin-bottom: 20px;
+  color: white;
+  border-radius: 20px;
+  gap: 100px;
+  padding: 15px;
+}
+
+.parent4 {
+  font-family: sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  display: flex;
+  align-items: center;
+  background-color: rgba(11, 1, 53, 0.61);
+  margin-bottom: 20px;
+  color: white;
+  gap: 6px;
+  border-radius: 20px;
+  margin-top: 80px;
+}
+
+.container2,
+.container3,
+.container4,
+.container5 {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+  width: 40%;
+  height: 280px;
+  padding: 15px;
+  font-size: 20px;
+}
+
+.container2::before,
+.container3::before,
+.container4::before,
+.container5::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-image: url("./img/ribbon.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  opacity: 0.7;
+  z-index: 0;
+}
+
+.container2 h3,
+.container2 ul,
+.container3 h3,
+.container3 ul,
+.container4 h3,
+.container4 ul,
+.container5 h3,
+.container5 ul {
+  position: relative;
+  z-index: 1;
+}
+
+.container2,
+.container4 {
+  margin-left: 40px;
+}
+
+.container3,
+.container5 {
+  margin-right: 40px;
+}
+
+.container6 {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  gap: 5px;
+}
+
+.container6::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-image: url("./img/ribbon.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  opacity: 0.4;
+  z-index: 0;
+}
+.container6 #Submit,
+.container6_1 #para7,
+.container6_1 #INPUT,
+.container6_1 #ResumeTXT,
+.container6_1 #upload-btn,
+.container6_2 #para7_1,
+.container6_2 #INPUT_description,
+.container6_2 #DescriptionTXT,
+.container6_2 #Discription_upload-btn {
+  position: relative;
+  z-index: 1;
+}
+
+.container6_1,
+.container6_2 {
+  position: relative;
+  overflow: hidden;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  box-sizing: border-box;
+  border-radius: 10px;
+  width: 48%;
+}
+
+#para {
+  color: white;
+  font-size: 20px;
+  position: relative;
+  z-index: 1;
+  margin-top: 100px;
+}
+
+#ResumeTXT,
+#DescriptionTXT {
+  border: 1px solid black;
+  border-radius: 8px;
+}
+
+textarea {
+  background-color: white;
+  color: black;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+#INPUT,
+#INPUT_description,
+#Submit {
+  display: inline-block;
+  padding: 12px 20px;
+  background-color: black;
+  color: white;
+  border: 1px solid white;
+  border-radius: 8px;
+  font-size: 18px;
+  background-color: black;
+  color: white;
+  text-align: center;
+  margin-bottom: 5px;
+  margin-top: 5px;
+}
+
+#para2,
+#para3,
+#para4,
+#para5 {
+  margin: 2px;
+  padding: 2px;
+  margin-left: 25px;
+}
+
+#para2 li,
+#para3 li,
+#para4 li,
+#para5 li {
+  padding-left: 2px;
+  text-indent: -10px;
+}
+
+#para6 {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  color: white;
+  font-family: sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  margin-top: 100px;
+  margin-bottom: 15px;
+  z-index: 1;
+}
+#para6 span {
+  position: relative;
+  z-index: 2;
+}
+
+#para6::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-image: url("./img/ribbon.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  opacity: 0.4;
+  z-index: 0;
+}
+#para6 i {
+  padding: 5px;
+}
+
+#analysis_status {
+  color: #779de0;
+  font-size: 16px;
+  text-align: center;
+  margin: 15px;
+}
+
+#INPUT,
+#INPUT_description {
+  display: none;
+}
+
+#upload-btn,
+#Discription_upload-btn {
+  display: inline-block;
+  padding: 12px 20px;
+  background-color: black;
+  color: white;
+  border: 1px solid white;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+#Submit:hover,
+#upload-btn:hover,
+#Discription_upload-btn:hover,
+#MockInterviewer:hover,
+#ATS_score:hover,
+#resumeComparison:hover,
+#Templates_btn:hover,
+#ProgressDashboard:hover {
+  opacity: 0.65;
+  transform: scale(0.95);
+}
+
+#resultsSection {
+  margin: 30px auto;
+  padding: 20px;
+  width: 90%;
+}
+
+.resultsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.resultBox {
+  padding: 20px;
+  border: 1px solid gray;
+  border-radius: 8px;
+  min-width: 0;
+}
+
+#resumeResultText {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+#changesList li {
+  margin: 10px 0;
+}
+
+@media (max-width: 700px) {
+  .resultsGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.parent_btw {
+  align-items: center;
+  text-align: center;
+  padding: 8px;
+  margin-top: 0;
+}
+
+.parent3 {
+  font-family: sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  display: flex;
+  align-items: center;
+  background-color: rgba(11, 1, 53, 0.61);
+  margin-bottom: 20px;
+  color: white;
+  border-radius: 20px;
+  margin-top: 20px;
+
+  flex-wrap: wrap; /* allows items to drop to a new line */
+  gap: 100px;
+}
+
+.container7,
+.container8,
+.container9,
+.container10 {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  width: 600px;
+  aspect-ratio: 16 / 9;
+  margin-right: 7px;
+  height: 200px;
+  margin-left: 25px;
+}
+
+.container7::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-image: url("./img/score.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  opacity: 0.7;
+  z-index: 0;
+}
+
+.container8::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-image: url("./img/AI\ mock\ interviewer.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  opacity: 0.7;
+  z-index: 0;
+}
+
+.container9::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-image: url("./img/templets.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  opacity: 0.7;
+  z-index: 0;
+}
+
+.container10::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-image: url("./img/comparison.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  opacity: 0.7;
+  z-index: 0;
+}
+
+#para8,
+#para9 {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  color: white;
+  font-family: sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+
+  margin-bottom: 25px;
+  z-index: 1;
+  max-width: 58%;
+  margin-left: 2px;
+}
+#para10,
+#para11 {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  color: white;
+  font-family: sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+
+  margin-bottom: 25px;
+  z-index: 1;
+  max-width: 48%;
+  margin-left: 2px;
+}
+#para12 {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  color: white;
+  font-family: sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  margin: 4px;
+  margin-bottom: 25px;
+  z-index: 1;
+  max-width: 40%;
+  margin-left: auto; /* pushes the whole block to the right */
+  text-align: left;
+  padding: 10px;
+}
+
+.container7 h2,
+.container8 h2,
+.container9 h2,
+.container10 h2 {
+  position: relative;
+  z-index: 1;
+  margin-bottom: 2px;
+  margin-top: 1px;
+  padding: 5px;
+}
+
+.container11 h2 {
+  position: relative;
+  z-index: 1;
+  margin-bottom: 2px;
+  margin-top: 5px;
+  text-align: right;
+  padding-right: 200px;
+}
+
+#MockInterviewer,
+#Templates_btn {
+  display: inline-block;
+  padding: 4px;
+  background-color: black;
+  color: white;
+  border: 1px solid black;
+  border-radius: 8px;
+  font-size: 15px;
+  position: relative;
+  z-index: 1;
+
+  position: absolute;
+  bottom: 18px;
+  right: 72%;
+  cursor: pointer;
+  backdrop-filter: blur(2px);
+  display: flex;
+}
+
+#ATS_score {
+  display: inline-block;
+  padding: 4px;
+  background-color: black;
+  color: white;
+  border: 1px solid black;
+  border-radius: 8px;
+  font-size: 15px;
+  position: relative;
+  z-index: 1;
+
+  position: absolute;
+  bottom: 16px;
+  right: 74%;
+  cursor: pointer;
+  backdrop-filter: blur(2px);
+  display: flex;
+}
+#resumeComparison {
+  display: inline-block;
+  padding: 4px;
+  background-color: black;
+  color: white;
+  border: 1px solid black;
+  border-radius: 8px;
+  font-size: 16px;
+  position: relative;
+  z-index: 1;
+
+  position: absolute;
+  bottom: 10px;
+  right: 72%;
+  cursor: pointer;
+  backdrop-filter: blur(2px);
+  display: flex;
+}
+#ProgressDashboard {
+  display: inline-block;
+  padding: 10px;
+  background-color: black;
+  color: white;
+  border: 1px solid black;
+  border-radius: 8px;
+  font-size: 18px;
+  position: relative;
+  z-index: 1;
+
+  position: absolute;
+  bottom: 0.1px;
+  right: 25%;
+  cursor: pointer;
+  backdrop-filter: blur(2px);
+  display: flex;
+}
+
+#MockInterviewer i,
+#ATS_score i,
+#Templates_btn i,
+#resumeComparison i,
+#ProgressDashboard i {
+  color: rgb(93, 192, 225);
+  padding-top: 1px;
+  padding-right: 1px;
+  padding-bottom: 1px;
+  padding-left: 8px;
+}
+
+.container11 {
+  position: relative;
+  overflow: hidden;
+}
+
+.container11::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-image: url("./img/progressDashboard.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  opacity: 0.7;
+  z-index: 0;
+}
+
+.container11 {
+  border-radius: 20px;
+  width: 100%;
+  height: 220px;
+  border-color: #60a5fa;
+}
+
+.parent5 {
+  display: flex;
+  align-items: center;
+  background-color: rgba(11, 1, 53, 0.61);
+  margin-bottom: 20px;
+  color: white;
+  border-radius: 20px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.Nav_bar {
+  background-color: black;
+  background-image: url("./img/ribbon.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 12px;
+  border-color: #60a5fa;
+  margin-bottom: 2px;
+  margin-top: 2px;
+  font-family: sans-serif;
+  font-size: 20px;
+  font-weight: 300;
+  padding: 0;
+  width: 100%;
+}
+.Nav_bar a {
+  text-decoration: none;
+}
+#logo1 {
+  border-radius: 50%;
+}
+
+#MODE {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 20px;
+  font-weight: 300;
+  color: white;
+}
+.logo {
+  height: 100px; /* adjust to fit your navbar height */
+  width: auto;
+  margin-right: 20px;
+  vertical-align: middle;
+  padding: 5px;
+}
+
+/* for about us.html page */
+
+.container_Aboutus {
+  padding: 20px;
+  background-color: black;
+  color: white;
+  width: 100%;
+  height: fit-content;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+#Aboutus1,
+#Aboutus2,
+#Aboutus3,
+#Aboutus4,
+#Aboutus5,
+#Aboutus6,
+#Aboutus7,
+#Aboutus8 {
+  background-image: url("./img/ribbon.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 12px;
+  border-color: #60a5fa;
+}
+h3 {
+  margin: 4px;
+}
+
+/*      Analyzed_page CSS       */
+
+.QUIZ_AREA0,
+.Resume_Template0,
+.ANALYSIS0,
+.Comparison0 {
+  margin-top: 0;
+  background: none;
+  align-items: center;
+  justify-content: center;
+  height: 15vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  background-image: url(./img/ribbon2.png);
+  border-radius: 12px;
+}
+
+#QUIZ_img0,
+#Template_img0,
+#ANALYSIS0_img0,
+#Comparison0_img0 {
+  display: block;
+  position: relative;
+  object-fit: contain;
+  width: 8%;
+  align-items: center;
+  border-radius: 50%;
+  padding: 0;
+}
+
+#ATS_checker button:hover,
+#Quiz_generator button :hover {
+  opacity: 0.65;
+}
+
+#ATS_checker,
+#Quiz_generator {
+  box-sizing: border-box;
+  width: 50%;
+  background-color: white;
+  color: #111;
+  font-size: 16px;
+  line-height: 1.7;
+  border-radius: 12px;
+  max-height: 600px;
+  overflow-y: auto;
+}
+
+#resume-output,
+#changes-output,
+#ATS_checker_result {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  padding: 0;
+}
+
+#ATS_checker button,
+#Quiz_generator button {
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgb(3, 3, 3);
+  color: black;
+  background-color: white;
+  font-size: 18px;
+  font-family: serif;
+  font-weight: 800;
+  padding: 8px;
+}
+
+.QUIZ_AREA00 {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 22px;
+  font-weight: 600;
+  margin-top: 5%;
+  background-color: rgba(11, 1, 53, 0.61);
+  background-image: url(./img/ribbon2.png);
+  border-radius: 18px;
+}
+#templates,
+#templet_editor {
+  color: white;
+  background-image: url(./img/ribbon2.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 100%;
+  margin-bottom: 20px;
+}
+#Template_header {
+  color: white;
+  font-size: larger;
+  font-weight: 700;
+}
+
+/*RESUME_RESULT PAGE */
+
+.result_container1 {
+  color: white;
+  padding: 5%;
+  background-color: rgba(11, 1, 53, 0.61);
+}
+.ResumeType_btns {
+  color: white;
+  padding: 5%;
+  background-color: rgba(11, 1, 53, 0.61);
+}
+
+.Result_parent1 {
+  color: white;
+  display: flex;
+  gap: 2%;
+}
+.Result_parent1 p {
+  color: black;
+}
+.ResumeType_btns,
+.Quiz_generator_btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10%;
+}
+
+#casual_resume_btn,
+#professional_resume_btn,
+#punchy_resume_btn,
+#Result_quiz_btn {
+  transition: all 0.3s ease;
+  color: white;
+  padding: 10px 20px;
+  background-color: white;
+  color: black;
+  border: 1px solid rgba(96, 165, 250, 0.4);
+  cursor: pointer;
+  padding: 12px;
+  border-radius: 12%;
+  font-family: serif;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+#casual_resume_btn:hover,
+#professional_resume_btn:hover,
+#punchy_resume_btn:hover,
+#Result_quiz_btn:hover {
+  transform: scale(1.3);
+  opacity: 0.8;
+}
+
+.result_container2,
+.result_container3 {
+  width: 48%;
+  border: 1px solid #333;
+  border-radius: 10px;
+}
+
+.Result_parent1 {
+  border: 1px solid #333;
+  border-radius: 10px;
+}
+#result_container2 p,
+#result_container3 p,
+.ANALYSIS_container1 p {
+  font-size: 14px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  background-color: white;
+  color: black;
+}
+
+.result_container1,
+.ResumeType_btns {
+  padding: 5px;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+/*RESUME_QUIZ PAGE */
+.QUIZ_AREA00 h2,
+.QUIZ_AREA00 h3 {
+  color: white;
+  padding-left: 35px;
+}
+#quizarea000 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.Mock_btns {
+  display: flex;
+  gap: 80%;
+  padding-left: 5%;
+}
+#mock_btn1,
+#mock_btn2 {
+  padding: 8px;
+  color: black;
+  background-color: grey;
+  border-radius: 12px;
+  font-family: serif;
+  font-size: 15px;
+  font-weight: 600;
+  border: solid 2px white;
+}
+#mock_btn1:hover,
+#mock_btn2:hover {
+  opacity: 0.8;
+  cursor: pointer;
+}
+.QUIZ_AREA1 {
+  margin-top: 5%;
+  background-color: rgba(11, 1, 53, 0.61);
+}
+.QUIZ_AREA1 h3 {
+  color: white;
+}
+#mock_para3 {
+  background-color: white;
+  color: black;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.6;
+  padding: 15px;
+}
+#mock_para1 {
+  margin-top: 15px;
+  padding: 10px;
+  color: white;
+  font-family: serif;
+  font-weight: 600;
+  font-size: 14px;
+  padding-left: 35px;
+}
+
+.QUIZ_container,
+.ANALYSIS_container,
+.Comparison_container {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  gap: 5px;
+}
+
+.ANALYSIS_container1 {
+  border: 1px solid #333;
+  border-radius: 10px;
+  color: white;
+  background-image: url(./img/ribbon2.png);
+}
+
+/*RESUME_COMPARISON PAGE */
+#Comparison1 h2 {
+  color: white;
+}
+#Comparison1 {
+  border: 1px solid #333;
+  border-radius: 10px;
+  background-image: url(./img/ribbon2.png);
+}
+#comparison_btn,
+#Comparison_jon_DescriptionTXT {
+  margin-top: 15px;
+  width: 100%;
+  font-family: "Times New Roman", Times, serif;
+  font-weight: 600;
+  font-size: 18px;
+  border-radius: 12px;
+  box-shadow: 0 0 5px white;
+  padding: 5px;
+  border: solid 2px black;
+}
+#comparison_btn:hover {
+  transform: scale(0.88);
+  opacity: 0.8;
+}
+
+.Comparison2,
+.Comparison3 {
+  color: white;
+  border: 1px solid #333;
+  border-radius: 15px;
+  padding: 20px;
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+}
+#circular_progress,
+#circular_progress_2 {
+  width: 125px;
+  height: 125px;
+  border-radius: 50%;
+  background: #303030;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  margin: 20px auto;
+}
+#circular_progress::before,
+#circular_progress_2::before {
+  content: "";
+  position: absolute;
+  width: 105px;
+  height: 105px;
+  border-radius: 50%;
+  background-color: #101010;
+}
+
+#score_value,
+#score_value_2 {
+  position: relative;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.Comparison2_1,
+.Comparison2_2 {
+  width: 49%;
+  border: 1px solid #333;
+  background-image: url(./img/ribbon2.png);
+  border-radius: 12px;
+}
+
+.Progress_container1 {
+  color: white;
+  background-image: url(./img/ribbon2.png);
+}
+
+.Progress_container2 {
+  display: flex;
+  gap: 15px;
+}
+.Progress_container2_1,
+.Progress_container2_2 {
+  width: 49%;
+  border: 1px solid #333;
+  align-items: center;
+  text-align: center;
+  background-color: black;
+  border-radius: 12px;
+}
+.Progress_container3 {
+  background-color: black;
+  border-radius: 12px;
+  margin: 25px;
+  font-size: 30px;
+  padding: 20px;
+}
+#ATS_graph {
+  width: 100%;
+  max-height: 350px;
+}
+.progress_table {
+  width: 80%;
+  border-collapse: collapse;
+  background-color: #101010;
+  color: white;
+  text-align: center;
+}
+
+.progress_table th,
+.progress_table td {
+  padding: 15px;
+  border-bottom: 1px solid #333333;
+}
+
+.progress_table th {
+  background-color: #1c1c1c;
+  color: #779de0;
+}
+
+.progress_table tr:hover {
+  background-color: #202020;
+}
+.Progress_container4 {
+  color: white;
+  border: 1px solid #333;
+  border-radius: 12px;
+  margin-top: 15px;
+  padding: 15px;
+}
+.Progress_container5 {
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  padding: 4%;
+  color: white;
+  background-color: rgba(11, 1, 53, 0.61);
+}
+#history_status {
+  color: white;
+  font-size: 25px;
+  font-family: "Times New Roman", Times, serif;
+  font-weight: 500;
+  text-align: center;
+}
+#latest_score,
+#best_score {
+  color: #779de0;
+  font-size: 35px;
+  font-weight: bold;
+}
+.progress_table {
+  color: white;
+}
+
+#comparison_status {
+  color: #779de0;
+  text-align: center;
+  font-size: 16px;
+}
+
+#comparison_para3,
+#comparison_para6 {
+  white-space: pre-wrap;
+  line-height: 1.6;
+}
+
+#comparison_para7 {
+  color: #779de0;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* LIGHT MODE */
+
+body.light-mode {
+  background-color: #f5f7fb;
+  color: black;
+  box-shadow: 0 0 15px #cccccc;
+}
+
+/* Parent containers */
+
+.light-mode .parent,
+.light-mode .parent2,
+.light-mode .parent3,
+.light-mode .parent4,
+.light-mode .parent5 {
+  background-color: #e1e9f5;
+  color: black;
+}
+
+/* Feature containers */
+
+.light-mode .container2,
+.light-mode .container3,
+.light-mode .container4,
+.light-mode .container5,
+.light-mode .container7,
+.light-mode .container8,
+.light-mode .container9,
+.light-mode .container10,
+.light-mode .container11 {
+  background-color: #ffffff;
+  color: black;
+}
+
+/* Reduce darkness of background images */
+
+.light-mode .container2::before,
+.light-mode .container3::before,
+.light-mode .container4::before,
+.light-mode .container5::before,
+.light-mode .container6::before,
+.light-mode .container7::before,
+.light-mode .container8::before,
+.light-mode .container9::before,
+.light-mode .container10::before,
+.light-mode .container11::before,
+.light-mode #para6::before {
+  opacity: 0.68;
+}
+
+/* Navigation bar */
+
+.light-mode .Nav_bar {
+  background-color: #ffffff;
+  background-image: none;
+}
+
+.light-mode .Nav_bar a,
+.light-mode #MODE {
+  color: black !important;
+}
+
+/* Text colours */
+
+.light-mode #para,
+.light-mode #para6,
+.light-mode #para7,
+.light-mode #para7_1,
+.light-mode #para8,
+.light-mode #para9,
+.light-mode #para10,
+.light-mode #para11,
+.light-mode #para12 {
+  color: black;
+}
+
+/* Buttons */
+
+.light-mode #Submit,
+.light-mode #upload-btn,
+.light-mode #Discription_upload-btn,
+.light-mode #ATS_score,
+.light-mode #MockInterviewer,
+.light-mode #Templates_btn,
+.light-mode #resumeComparison,
+.light-mode #ProgressDashboard {
+  background-color: #dce8fa;
+  color: black;
+  border: 1px solid #779de0;
+}
+
+/* Textareas */
+
+.light-mode textarea {
+  background-color: #ffffff;
+  color: black;
+  border: 1px solid #b5c2d5;
+}
+#rewrite_status {
+  color: #779de0;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.ResumeType_btns button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+#mock_para1 {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  color: white;
+  line-height: 1.6;
+  padding: 15px;
+}
+
+#mock_para2 {
+  width: 95%;
+  box-sizing: border-box;
+  padding: 15px;
+  font-size: 16px;
+  border-radius: 10px;
+  resize: vertical;
+  border: 1px solid black;
+}
+
+#quiz_status,
+#analysis_status {
+  color: #779de0;
+  text-align: center;
+}
+
+#mock_btn1:disabled,
+#mock_btn2:disabled,
+#Submit:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+#template-list {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: flex-start;
+  gap: 20px;
+  overflow-x: auto;
+  padding: 15px;
+  box-sizing: border-box;
+}
+
+#template-list .template-card {
+  width: 220px;
+  flex-shrink: 0;
+  height: auto;
+  padding: 15px;
+  box-sizing: border-box;
+  background-color: white;
+  color: black;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.template-preview {
+  background-color: white;
+  border: 1px solid #cccccc;
+  padding: 12px;
+  min-height: 240px;
+  text-align: left;
+  font-family: var(--resume-font), serif;
+  color: black;
+}
+
+.template-card button {
+  padding: 8px 25px;
+  background-color: #111111;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+#resume-paper {
+  background-color: white;
+  color: black;
+  padding: 30px;
+  min-height: 500px;
+  box-sizing: border-box;
+
+  font-family: var(--resume-font), serif;
+  font-size: var(--resume-size);
+
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+#resume-paper h1 {
+  color: var(--resume-color);
+  font-size: 2em;
+  margin: 0 0 8px;
+}
+
+#resume-paper .resume-section {
+  margin-top: var(--resume-spacing);
+}
+
+#resume-paper h2 {
+  color: var(--resume-color);
+  border-bottom: var(--resume-border);
+  font-size: 1.2em;
+  padding-bottom: 4px;
+  margin: 0 0 6px;
+}
+
+#resume-paper p {
+  color: black;
+  font-size: inherit;
+  font-weight: normal;
+  white-space: pre-wrap;
+  line-height: 1.5;
+  margin: 4px 0;
+}
+#custom-controls {
+  padding: 20px;
+  margin: 20px 0;
+  background-color: #171321;
+  color: white;
+  border: 1px solid #444444;
+  border-radius: 12px;
+}
+
+#custom-controls[hidden] {
+  display: none;
+}
+
+#custom-controls label {
+  display: inline-block;
+  margin: 10px;
+}
+
+#custom-controls select {
+  padding: 8px;
+  border-radius: 6px;
+}
+
+#custom-controls input[type="color"] {
+  width: 45px;
+  height: 35px;
+  cursor: pointer;
+  vertical-align: middle;
+}
+@media print {
+  @page {
+    size: A4;
+    margin: 15mm;
+  }
+
+  #Template_body {
+    background: white;
+    margin: 0;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  #Template_body > :not(.RESUME_template),
+  #templates,
+  #form-box,
+  #custom-controls,
+  #templet_editor > h2,
+  #templet_editor > p,
+  #preview-box > h3 {
+    display: none !important;
+  }
+
+  .RESUME_template,
+  #templet_editor,
+  #editor-area,
+  #preview-box {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    background: white !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+  }
+
+  #resume-paper {
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    overflow: visible;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  #resume-paper h2 {
+    break-after: avoid;
+  }
+}
+/* FIX RESUME FONT AND DEFAULT PADDING */
+
+.resume-sheet * {
+  font-family: inherit;
+  padding: 0;
+  box-sizing: border-box;
+}
+.resume-sheet {
+  --header-bg: transparent;
+  --header-color: var(--resume-color);
+  --contact-color: #444444;
+  --header-padding: 0;
+  --sidebar-bg: #f0f2f5;
+  --sheet-gap: var(--resume-spacing);
+}
+
+:is(#resume-paper, .template-preview).resume-sheet {
+  background: white;
+  color: #222222;
+  text-align: left;
+  font-family: var(--resume-font), serif;
+}
+
+:is(#resume-paper, .template-preview).resume-sheet .resume-header {
+  background: var(--header-bg);
+  text-align: var(--resume-align);
+  padding: var(--header-padding);
+  margin-bottom: 1.2em;
+}
+
+:is(#resume-paper, .template-preview).resume-sheet .resume-header h1 {
+  color: var(--header-color);
+  font-size: 2em;
+  margin: 0 0 0.4em;
+}
+
+:is(#resume-paper, .template-preview).resume-sheet .resume-header p {
+  color: var(--contact-color);
+}
+
+.resume-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.2em;
+}
+
+.resume-main,
+.resume-sidebar {
+  min-width: 0;
+}
+
+.resume-sidebar {
+  background: var(--sidebar-bg);
+  padding: 1em;
+}
+
+.resume-sheet[data-layout="left"] .resume-columns {
+  grid-template-columns: minmax(0, 32%) minmax(0, 1fr);
+}
+
+.resume-sheet[data-layout="right"] .resume-columns {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 32%);
+}
+
+:is(#resume-paper, .template-preview).resume-sheet .resume-section {
+  margin: 0 0 var(--sheet-gap);
+}
+
+:is(#resume-paper, .template-preview).resume-sheet h2 {
+  font-size: 1.15em;
+  color: var(--resume-color);
+  border-bottom: var(--resume-border);
+  padding-bottom: 0.3em;
+  margin: 0 0 0.5em;
+}
+
+:is(#resume-paper, .template-preview).resume-sheet p {
+  font-size: inherit;
+  font-weight: normal;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.resume-sheet[data-header="solid"] {
+  --header-bg: var(--resume-color);
+  --header-color: white;
+  --contact-color: white;
+  --header-padding: 1.2em;
+}
+
+.resume-sheet[data-header="line"] .resume-header {
+  border-bottom: 2px solid var(--resume-color);
+  padding-bottom: 0.8em;
+}
+
+/* CLASSIC */
+
+.resume-sheet[data-template="classic"] h2 {
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* MODERN */
+
+.resume-sheet[data-template="modern"] {
+  --sidebar-bg: #e8eff8;
+}
+
+.resume-sheet[data-template="modern"] .resume-sidebar {
+  border-radius: 4px;
+}
+
+/* MINIMAL */
+
+.resume-sheet[data-template="minimal"] .resume-header {
+  margin-bottom: 2em;
+}
+
+.resume-sheet[data-template="minimal"] h2 {
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* PROFESSIONAL */
+
+.resume-sheet[data-template="professional"] {
+  --sidebar-bg: #edf0f3;
+}
+
+.resume-sheet[data-template="professional"] .resume-sidebar {
+  border-left: 2px solid var(--resume-color);
+}
+
+/* EXECUTIVE */
+
+.resume-sheet[data-template="executive"] {
+  --header-padding: 2em;
+}
+
+.resume-sheet[data-template="executive"] h2 {
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* TECHNICAL */
+
+.resume-sheet[data-template="technical"] {
+  --sidebar-bg: #e1eeea;
+}
+
+.resume-sheet[data-template="technical"] .resume-sidebar {
+  border-left: 3px solid var(--resume-color);
+}
+
+/* ACADEMIC */
+
+.resume-sheet[data-template="academic"] .resume-section {
+  border-left: 2px solid #aaaaaa;
+  padding-left: 1em;
+}
+
+/* FRESHER */
+
+:is(#resume-paper, .template-preview) .resume-section {
+  overflow-wrap: anywhere;
+}
+
+:is(#resume-paper, .template-preview)[data-template="fresher"]
+  .resume-section
+  h2 {
+  background: #eeebf7;
+  padding: 0.5em;
+  border: none;
+}
+
+/* COMPACT */
+
+.resume-sheet[data-template="compact"] {
+  --sheet-gap: 0.6em;
+}
+
+.resume-sheet[data-template="compact"] .resume-header {
+  margin-bottom: 0.8em;
+}
+
+/* ELEGANT */
+
+.resume-sheet[data-template="elegant"] .resume-section {
+  display: grid;
+  grid-template-columns: 30% minmax(0, 1fr);
+  gap: 1em;
+  align-items: start;
+  border-bottom: 1px solid #dddddd;
+  padding-bottom: 1em;
+}
+
+.resume-sheet[data-template="elegant"] h2 {
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+#template-list .template-card {
+  width: 230px;
+  height: auto;
+  padding: 12px;
+  background: #eeeeee;
+  border-radius: 12px;
+  transition: transform 0.25s ease;
+}
+
+#template-list .template-card:hover {
+  transform: translateY(-5px);
+}
+
+.template-preview.resume-sheet {
+  min-height: 290px;
+  padding: 10px;
+  background: white;
+  font-size: calc(var(--resume-size) * 0.48);
+  --sheet-gap: 0.8em;
+  box-shadow: 0 3px 10px #00000020;
+}
+
+.template-preview.resume-sheet h1 {
+  font-size: 1.8em;
+}
+
+.template-preview.resume-sheet .resume-columns {
+  gap: 0.6em;
+}
+
+.template-preview.resume-sheet .resume-sidebar {
+  padding: 0.6em;
+}
+
+.template-card h3 {
+  margin: 15px 0;
+}
+
+.template-card button {
+  width: 100%;
+}
+@media print {
+  #resume-paper {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  #resume-paper .resume-header {
+    break-inside: avoid;
+  }
+
+  #resume-paper h2 {
+    break-after: avoid;
+  }
+
+  #resume-paper .resume-sidebar {
+    min-width: 0;
+  }
+}
+
+/* HIDE QUIZ UPLOAD SECTION WHEN USING SAVED ANALYSIS */
+.QUIZ_container[hidden] {
+  display: none !important;
+}

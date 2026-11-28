@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resume_templates</title>
+    <link rel="stylesheet" href="ARIA.css" />
+  </head>
+  <body id="Template_body">
+    <div class="Resume_Template0">
+      <img id="Template_img0" src="./img/LOGO.png" />
+    </div>
+
+    <header id="Template_header">
+      <h1>Resume Builder</h1>
+      <p>Pick a template, fill your details and make your resume.</p>
+    </header>
+
+    <div class="RESUME_template">
+      <div id="templates">
+        <h2>Step 1: Choose a Template</h2>
+        <p>Click on "Select" button under any template.</p>
+
+        <div id="template-list"></div>
+      </div>
+
+      <section id="templet_editor">
+        <h2>Step 2: Fill Your Details</h2>
+        <p>Selected template: <span id="selected-name">None</span></p>
+        <div id="custom-controls" hidden>
+          <h3>Customize Your Resume</h3>
+
+          <label for="custom-color">Accent Colour</label>
+          <input type="color" id="custom-color" value="#24538c" />
+
+          <label for="custom-font">Font Family</label>
+          <select id="custom-font">
+            <option value="Arial">Arial</option>
+            <option value="Times New Roman">Times New Roman</option>
+            <option value="Georgia">Georgia</option>
+            <option value="Calibri">Calibri</option>
+          </select>
+
+          <label for="custom-size">Font Size</label>
+          <select id="custom-size">
+            <option value="10">10</option>
+            <option value="11">11</option>
+            <option value="12" selected>12</option>
+            <option value="13">13</option>
+            <option value="14">14</option>
+          </select>
+
+          <label for="custom-align">Header Alignment</label>
+          <select id="custom-align">
+            <option value="left">Left</option>
+            <option value="center">Center</option>
+            <option value="right">Right</option>
+          </select>
+
+          <label for="custom-spacing">Section Spacing</label>
+          <select id="custom-spacing">
+            <option value="8">Compact</option>
+            <option value="16" selected>Normal</option>
+            <option value="24">Spacious</option>
+          </select>
+
+          <label>
+            <input type="checkbox" id="custom-border" checked />
+            Section Divider Lines
+          </label>
+          <label for="custom-layout">Resume Layout</label>
+
+          <select id="custom-layout">
+            <option value="single">Single Column</option>
+            <option value="left">Left Sidebar</option>
+            <option value="right">Right Sidebar</option>
+          </select>
+
+          <label for="custom-header">Header Style</label>
+
+          <select id="custom-header">
+            <option value="plain">Plain</option>
+            <option value="solid">Solid Colour</option>
+            <option value="line">Bottom Border</option>
+          </select>
+        </div>
+        <div id="editor-area">
+          <div id="form-box">
+            <h3>Your Information</h3>
+
+            <label for="fullname">Full Name</label><br />
+            <input
+              type="text"
+              id="fullname"
+              placeholder="Enter your name"
+            /><br /><br />
+
+            <label for="email">Email</label><br />
+            <input
+              type="email"
+              id="email"
+              placeholder="Enter your email"
+            /><br /><br />
+
+            <label for="phone">Phone</label><br />
+            <input
+              type="text"
+              id="phone"
+              placeholder="Enter your phone number"
+            /><br /><br />
+
+            <label for="address">Address</label><br />
+            <input
+              type="text"
+              id="address"
+              placeholder="Enter your city"
+            /><br /><br />
+
+            <label for="summary">Career Objective</label><br />
+            <textarea
+              id="summary"
+              rows="4"
+              cols="35"
+              placeholder="Write 2-3 lines about yourself"
+            ></textarea
+            ><br /><br />
+
+            <label for="education">Education</label><br />
+            <textarea
+              id="education"
+              rows="4"
+              cols="35"
+              placeholder="Degree, college, year"
+            ></textarea
+            ><br /><br />
+
+            <label for="skills">Skills</label><br />
+            <textarea
+              id="skills"
+              rows="3"
+              cols="35"
+              placeholder="HTML, CSS, JavaScript"
+            ></textarea
+            ><br /><br />
+
+            <label for="experience">Experience</label><br />
+            <textarea
+              id="experience"
+              rows="4"
+              cols="35"
+              placeholder="Write your work experience"
+            ></textarea>
+            <br /><br />
+
+            <label for="projects">Projects</label><br />
+            <textarea
+              id="projects"
+              rows="4"
+              cols="35"
+              placeholder="Project name and description"
+            ></textarea>
+            <br /><br />
+
+            <button id="show-btn">Show Resume</button>
+            <button id="print-btn">Print Resume</button>
+          </div>
+
+          <div id="preview-box">
+            <h3>Resume Preview</h3>
+            <div id="resume-paper">
+              <p>Your resume will show here.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <script src="ARIA_Templates.js"></script>
+  </body>
+</html>
