@@ -252,3 +252,159 @@ async function loadQuizStats() {
 
 loadHistory();
 loadQuizStats();
+
+const aiProgressButton = document.getElementById("AI_progress_btn");
+
+const aiProgressStatus = document.getElementById("AI_progress_status");
+
+const aiProgressResults = document.getElementById("AI_progress_results");
+// DISPLAY AI GENERATED LISTS
+
+function displayAIList(elementId, items) {
+  const element = document.getElementById(elementId);
+
+  element.textContent = "";
+
+  if (items.length === 0) {
+    const listItem = document.createElement("li");
+
+    listItem.textContent = "No recommendations available.";
+
+    element.appendChild(listItem);
+
+    return;
+  }
+
+  items.forEach(function (item) {
+    const listItem = document.createElement("li");
+
+    listItem.textContent = item;
+
+    element.appendChild(listItem);
+  });
+}
+// GENERATE AI PROGRESS INSIGHTS
+
+aiProgressButton.addEventListener("click", async function () {
+  // STEP 1: CHECK LOGIN
+
+  const token = localStorage.getItem("access_token");
+
+  if (!token) {
+    window.location.href = "login.html";
+
+    return;
+  }
+
+  // STEP 2: UPDATE BUTTON AND STATUS
+
+  aiProgressButton.disabled = true;
+
+  aiProgressButton.textContent = "ANALYZING PROGRESS...";
+
+  aiProgressStatus.textContent = "Gemini AI is reviewing your performance...";
+
+  aiProgressResults.hidden = true;
+
+  try {
+    // STEP 3: SEND REQUEST TO BACKEND
+
+    const response = await fetch(
+      API_URL + "/progress/insights",
+
+      {
+        method: "POST",
+
+        headers: {
+          Authorization: "Bearer " + token,
+        },
+      },
+    );
+
+    // STEP 4: HANDLE EXPIRED TOKEN
+
+    if (response.status === 401) {
+      localStorage.removeItem("access_token");
+
+      sessionStorage.removeItem("resume_id");
+
+      sessionStorage.removeItem("analysis_result");
+
+      window.location.href = "login.html";
+
+      return;
+    }
+
+    // STEP 5: READ API RESPONSE
+
+    const result = await response.json();
+
+    if (!response.ok) {
+      throw new Error(
+        typeof result.detail === "string"
+          ? result.detail
+          : "Unable to generate AI insights",
+      );
+    }
+
+    // STEP 6: HANDLE EMPTY HISTORY
+
+    if (result.status === "empty") {
+      aiProgressStatus.textContent = result.message;
+
+      return;
+    }
+
+    // STEP 7: DISPLAY AI RESULTS
+
+    const ai = result.insights;
+
+    // OVERALL SUMMARY
+
+    document.getElementById("AI_progress_summary").textContent = ai.summary;
+
+    // STRENGTHS
+
+    displayAIList("AI_progress_strengths", ai.strengths);
+
+    // WEAKNESSES
+
+    displayAIList("AI_progress_weaknesses", ai.weaknesses);
+
+    // RECOMMENDED SKILLS
+
+    displayAIList("AI_progress_skills", ai.recommended_skills);
+
+    // INTERVIEW ADVICE
+
+    document.getElementById("AI_progress_interview").textContent =
+      ai.interview_advice;
+
+    // SEVEN-DAY PLAN
+
+    displayAIList("AI_progress_plan", ai.action_plan);
+
+    // STEP 8: SHOW RESULTS
+
+    aiProgressResults.hidden = false;
+
+    aiProgressStatus.textContent =
+      "Reviewed " +
+      result.analyses_reviewed +
+      " resume assessments and " +
+      result.quizzes_reviewed +
+      " mock interviews.";
+  } catch (error) {
+    // STEP 9: HANDLE ERRORS
+
+    console.error(error);
+
+    aiProgressStatus.textContent = error.message;
+  } finally {
+    // STEP 10: RESET BUTTON
+
+    aiProgressButton.disabled = false;
+
+    aiProgressButton.textContent = "GENERATE AI INSIGHTS";
+  }
+});

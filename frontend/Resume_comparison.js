@@ -13,6 +13,11 @@ const jobText = document.getElementById("Comparison_jon_DescriptionTXT");
 const compareButton = document.getElementById("comparison_btn");
 const statusMessage = document.getElementById("comparison_status");
 
+const enableAI = document.getElementById("enableAI");
+
+const aiComparisonSection = document.getElementById("ai_comparison_section");
+
+const aiComparisonOutput = document.getElementById("ai_comparison_output");
 // API REQUEST FUNCTION
 
 async function apiRequest(endpoint, options) {
@@ -156,6 +161,24 @@ function getSuggestions(analysis) {
   );
 }
 
+// REQUEST AI COMPARISON
+
+async function compareWithAI(analysisId1, analysisId2, token) {
+  return await apiRequest("/resumes/compare-ai", {
+    method: "POST",
+
+    headers: {
+      Authorization: "Bearer " + token,
+      "Content-Type": "application/json",
+    },
+
+    body: JSON.stringify({
+      analysis_id1: analysisId1,
+
+      analysis_id2: analysisId2,
+    }),
+  });
+}
 // COMPARE BUTTON
 
 compareButton.addEventListener("click", async function (event) {
@@ -173,7 +196,7 @@ compareButton.addEventListener("click", async function (event) {
   const text2 = resumeText2.value.trim();
 
   const description = jobText.value.trim();
-
+  const useAI = enableAI.checked;
   // VALIDATE INPUTS
 
   if (!file1 && !text1) {
@@ -197,6 +220,9 @@ compareButton.addEventListener("click", async function (event) {
   statusMessage.style.color = "#779de0";
 
   // CLEAR OLD RESULTS
+  aiComparisonSection.hidden = true;
+
+  aiComparisonOutput.textContent = "";
 
   for (let i = 1; i <= 7; i++) {
     document.getElementById("comparison_para" + i).textContent = "";
@@ -274,7 +300,50 @@ compareButton.addEventListener("click", async function (event) {
     }
 
     statusMessage.textContent = "Comparison completed successfully.";
+    // AI-POWERED COMPARISON
 
+    if (useAI) {
+      aiComparisonSection.hidden = false;
+
+      aiComparisonOutput.textContent = "Generating AI comparison...";
+
+      statusMessage.textContent = "Gemini AI is comparing both resumes...";
+
+      try {
+        const result = await compareWithAI(
+          analysis1.analysis_id,
+
+          analysis2.analysis_id,
+
+          token,
+        );
+
+        const ai = result.ai_comparison;
+
+        // DISPLAY AI COMPARISON SUMMARY
+
+        aiComparisonOutput.textContent = ai.summary;
+
+        // RESUME 1 IMPROVEMENT SUGGESTIONS
+
+        document.getElementById("comparison_para3").textContent +=
+          "\n\nAI Improvement Suggestions:\n\n" + ai.resume1_suggestions;
+
+        // RESUME 2 IMPROVEMENT SUGGESTIONS
+
+        document.getElementById("comparison_para6").textContent +=
+          "\n\nAI Improvement Suggestions:\n\n" + ai.resume2_suggestions;
+
+        statusMessage.textContent = "AI-powered comparison completed.";
+      } catch (error) {
+        console.error(error);
+
+        aiComparisonOutput.textContent =
+          "AI comparison is currently unavailable.";
+
+        statusMessage.textContent = "Basic resume comparison completed.";
+      }
+    }
     document
       .getElementById("Comparison2")
       .scrollIntoView({ behavior: "smooth" });

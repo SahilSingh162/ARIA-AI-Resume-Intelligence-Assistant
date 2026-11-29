@@ -1702,3 +1702,271 @@ body.light-mode {
 .QUIZ_container[hidden] {
   display: none !important;
 }
+/* AI ANALYSIS OPTION */
+
+.AI_analysis_option {
+  margin: 15px 0;
+  padding: 15px;
+  border: 1px solid #404040;
+  border-radius: 8px;
+}
+
+.AI_analysis_option label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.AI_analysis_option input {
+  width: 16px;
+  height: 16px;
+  accent-color: #779de0;
+  cursor: pointer;
+}
+
+.AI_analysis_option p {
+  font-size: 12px;
+  opacity: 0.7;
+  margin-top: 8px;
+}
+
+/* DISPLAY MULTILINE ANALYSIS RESULTS */
+
+#ANALYSIS_ATS_Score,
+#ANALYSIS_Matched_skill,
+#ANALYSIS_Missing_skills,
+#ANALYSIS_improvement_suggestions {
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+  line-height: 1.7;
+}
+/* AI RESUME ANALYSIS RESULTS */
+
+#ATS_Score,
+#Matched_skill,
+#Missing_skills,
+#improvement_suggestions {
+  white-space: pre-line;
+
+  overflow-wrap: anywhere;
+
+  line-height: 1.7;
+}
+/* AI RESUME COMPARISON */
+
+#ai_comparison_section {
+  border: 1px solid #404040;
+
+  border-radius: 12px;
+
+  padding: 20px;
+
+  margin-top: 15px;
+}
+
+#ai_comparison_section h3 {
+  color: #779de0;
+}
+
+#ai_comparison_output,
+#comparison_para3,
+#comparison_para6,
+#comparison_para7 {
+  white-space: pre-line;
+
+  overflow-wrap: anywhere;
+
+  line-height: 1.7;
+}
+/* ==========================================
+   AI PROGRESS DASHBOARD
+========================================== */
+
+.AI_progress_container {
+  margin: 25px;
+
+  padding: 25px;
+
+  border: 1px solid #404040;
+
+  border-radius: 12px;
+}
+
+.AI_progress_container h2 {
+  color: #779de0;
+
+  margin-bottom: 15px;
+}
+
+.AI_progress_container h3 {
+  color: #779de0;
+
+  margin-top: 25px;
+
+  margin-bottom: 10px;
+}
+
+.AI_progress_container p {
+  line-height: 1.7;
+
+  white-space: pre-line;
+
+  overflow-wrap: anywhere;
+}
+
+.AI_progress_notice {
+  font-size: 12px;
+
+  opacity: 0.7;
+}
+
+#AI_progress_btn {
+  width: 100%;
+
+  padding: 12px;
+
+  margin-top: 15px;
+
+  background-color: #779de0;
+
+  color: white;
+
+  border: none;
+
+  border-radius: 8px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+#AI_progress_btn:hover {
+  opacity: 0.8;
+}
+
+#AI_progress_btn:disabled {
+  opacity: 0.5;
+
+  cursor: not-allowed;
+}
+
+#AI_progress_status {
+  margin-top: 15px;
+
+  font-size: 14px;
+
+  color: #779de0;
+}
+
+#AI_progress_results ul,
+#AI_progress_results ol {
+  padding-left: 25px;
+
+  line-height: 1.8;
+}
+
+#AI_progress_results li {
+  margin-bottom: 8px;
+
+  overflow-wrap: anywhere;
+}
+/* AI ANALYSIS OPTION */
+
+.AI_analysis_option {
+  color: #e0e0e0;
+}
+
+.AI_analysis_option label {
+  color: #ffffff;
+}
+
+.AI_analysis_option p {
+  color: #b0b0b0;
+}
+
+/* AI CAREER COACH */
+
+.AI_progress_container {
+  color: #e0e0e0;
+}
+
+.AI_progress_container h2,
+.AI_progress_container h3 {
+  color: #779de0;
+}
+
+.AI_progress_container p,
+.AI_progress_container li {
+  color: #e0e0e0;
+}
+
+.AI_progress_notice {
+  color: #b0b0b0;
+}
+
+#AI_progress_status {
+  color: #779de0;
+}
+
+/* AI RESUME COMPARISON */
+
+#ai_comparison_section {
+  color: #e0e0e0;
+}
+
+#ai_comparison_section h3 {
+  color: #779de0;
+}
+
+#ai_comparison_output,
+#comparison_status,
+#comparison_para1,
+#comparison_para2,
+#comparison_para3,
+#comparison_para4,
+#comparison_para5,
+#comparison_para6,
+#comparison_para7 {
+  color: #e0e0e0;
+}
+
+/* AI ATS ANALYSIS */
+
+#ANALYSIS_ATS_Score,
+#ANALYSIS_Matched_skill,
+#ANALYSIS_Missing_skills,
+#ANALYSIS_improvement_suggestions,
+#analysis_status {
+  color: white;
+}
+
+/* AI RESUME RESULTS */
+
+#ATS_Score,
+#Matched_skill,
+#Missing_skills,
+#improvement_suggestions {
+  color: white;
+}
+/* AI SECTIONS - LIGHT MODE */
+
+body.light-mode .AI_analysis_option,
+body.light-mode .AI_analysis_option label,
+body.light-mode .AI_analysis_option p,
+body.light-mode .AI_progress_container,
+body.light-mode .AI_progress_container p,
+body.light-mode .AI_progress_container li,
+body.light-mode #ai_comparison_section,
+body.light-mode #ai_comparison_output {
+  color: black;
+  font-size: 25px;
+}
+
+body.light-mode .AI_progress_container h2,
+body.light-mode .AI_progress_container h3,
+body.light-mode #ai_comparison_section h3,
+body.light-mode #AI_progress_status {
+  color: #345da7;
+}
