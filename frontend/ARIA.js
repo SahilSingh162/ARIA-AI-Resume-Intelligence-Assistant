@@ -37,6 +37,7 @@ const resumeFile = document.getElementById("INPUT");
 const resumeText = document.getElementById("ResumeTXT");
 const jobText = document.getElementById("DescriptionTXT");
 const analysisStatus = document.getElementById("analysis_status");
+const enableAI = document.getElementById("enableAI");
 
 let selectedResumeId = null;
 
@@ -79,6 +80,7 @@ submitButton.addEventListener("click", async function (event) {
   const file = resumeFile.files[0];
   const pastedResume = resumeText.value.trim();
   const pastedJob = jobText.value.trim();
+  const useAI = enableAI.checked;
 
   if (!file && !pastedResume) {
     alert("Please upload or paste your resume.");
@@ -132,17 +134,27 @@ submitButton.addEventListener("click", async function (event) {
     sessionStorage.setItem("resume_id", selectedResumeId);
 
     submitButton.textContent = "CALCULATING SCORES...";
-    analysisStatus.textContent = "Analyzing your resume. Please wait...";
+
+    if (useAI) {
+      analysisStatus.textContent = "Gemini AI is analyzing your resume...";
+    } else {
+      analysisStatus.textContent = "Analyzing your resume. Please wait...";
+    }
 
     const analysis = await apiRequest("/analyses", {
       method: "POST",
+
       headers: {
         ...headers,
         "Content-Type": "application/json",
       },
+
       body: JSON.stringify({
         resume_id: selectedResumeId,
+
         job_description_text: pastedJob,
+
+        use_ai: useAI,
       }),
     });
 

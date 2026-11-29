@@ -123,6 +123,65 @@ function displayResume(resumeText) {
 }
 // LOAD RESULTS
 
+// DISPLAY AI ANALYSIS RESULTS
+
+function displayAIAnalysis(analysis) {
+  // CHECK WHETHER AI ANALYSIS EXISTS
+
+  if (!analysis.ai_analysis) {
+    if (analysis.ai_status === "unavailable") {
+      suggestionsOutput.textContent +=
+        "\n\nAI is currently unavailable. " +
+        "Basic ATS analysis has been completed.";
+    }
+
+    return;
+  }
+
+  const ai = analysis.ai_analysis;
+
+  // DISPLAY HYBRID ATS SCORE
+
+  atsScore.textContent +=
+    "\n\nAI-ENHANCED ANALYSIS\n" +
+    "\nHybrid ATS Score: " +
+    ai.hybrid_ats_score +
+    "%" +
+    "\nSemantic Keyword Score: " +
+    ai.semantic_keyword_score +
+    "%" +
+    "\nExperience Relevance: " +
+    ai.experience_score +
+    "%" +
+    "\nContent Quality: " +
+    ai.content_score +
+    "%";
+
+  // DISPLAY SEMANTIC KEYWORD MATCHES
+
+  const semanticMatches = ai.semantic_matches.map(function (item) {
+    return item.skill + "\nEvidence: " + item.evidence;
+  });
+
+  matchedSkills.textContent +=
+    "\n\nAI Semantic Matches:\n\n" +
+    (semanticMatches.join("\n\n") || "No additional semantic matches found.");
+
+  // DISPLAY REMAINING MISSING SKILLS
+
+  missingSkills.textContent =
+    "Original Missing Skills:\n" +
+    (analysis.missing_keywords.join(", ") || "None") +
+    "\n\nRemaining Missing Skills After AI Analysis:\n" +
+    (ai.remaining_missing_keywords.join(", ") || "None");
+
+  // DISPLAY AI IMPROVEMENT SUGGESTIONS
+
+  suggestionsOutput.textContent +=
+    "\n\nAI Improvement Suggestions:\n\n" +
+    (ai.suggestions.join("\n\n") || "No additional suggestions.");
+}
+
 async function loadResults() {
   // Check login
   if (!token) {
@@ -217,6 +276,12 @@ async function loadResults() {
 
     suggestionsOutput.textContent =
       suggestions.join("\n\n") || "No basic improvements suggested.";
+
+    // DISPLAY LLM ANALYSIS
+
+    displayAIAnalysis(analysis);
+
+    // ENABLE RESUME REWRITING BUTTONS
 
     casualButton.disabled = false;
     professionalButton.disabled = false;

@@ -31,6 +31,18 @@
       <textarea id="Comparison_jon_DescriptionTXT" rows="3"></textarea>
     </div>
     <button id="comparison_btn" type="button">COMPARE RESUMES</button>
+    <div class="AI_analysis_option">
+      <label>
+        <input type="checkbox" id="enableAI" />
+
+        Enable AI-powered comparison
+      </label>
+
+      <p>
+        Compare experience, projects, technical skills and resume quality using
+        Gemini AI. Both resumes and the job description will be sent to Gemini.
+      </p>
+    </div>
     <p id="comparison_status" role="status"></p>
 
     <div class="Comparison2" id="Comparison2">
@@ -71,6 +83,11 @@
       <h3>Comparison Summary</h3>
       <p id="comparison_para7"></p>
     </div>
+    <section id="ai_comparison_section" hidden>
+      <h3>AI Comparison Summary</h3>
+
+      <p id="ai_comparison_output" role="status"></p>
+    </section>
     <script src="Resume_comparison.js"></script>
   </body>
 </html>
